@@ -10,4 +10,9 @@ With the icon pinned to taskbar
 
 * Start Menu
 
+![image](https://github.com/hereafter/taskbar-calendar/assets/1483954/8c25743e-81fb-41e3-a1dc-44ff7dad3e3f)
+
+
 * Desktop
+
+![image](https://github.com/hereafter/taskbar-calendar/assets/1483954/1bfb8958-f23c-4837-b59a-5e084b2a6042)
