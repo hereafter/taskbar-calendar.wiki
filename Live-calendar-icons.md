@@ -4,4 +4,3 @@ A live calendar icon could be pinned to the Taskbar, Start Menu or the Desktop.
 These icons would be updated when the system changes the date.
 
 Hit refresh to update these icons manually. 
-
