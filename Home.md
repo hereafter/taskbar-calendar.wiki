@@ -5,11 +5,13 @@ The icons are updated automatically every day, or upon logging in.
 
 * **Taskbar**
 
-![image](https://github.com/hereafter/taskbar-calendar/assets/1483954/381c59c9-fa70-4a9b-b736-f33cf1c9fd27)
+![image](https://github.com/hereafter/taskbar-calendar/assets/1483954/a63e5df8-3d61-499c-9bc1-96cdd0369776)
+
 
 * **Start Menu**
 
-![image](https://github.com/hereafter/taskbar-calendar/assets/1483954/8c25743e-81fb-41e3-a1dc-44ff7dad3e3f)
+![image](https://github.com/hereafter/taskbar-calendar/assets/1483954/13462bb9-f69b-4647-9097-f19c37503645)
+
 
 
 * **Desktop**
